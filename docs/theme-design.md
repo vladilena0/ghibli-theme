@@ -25,7 +25,7 @@ ghibli-theme/
 │   └── chihiro-dark.json           # Antigravity App Dark theme (paired under "千与千寻")
 ├── assets/
 │   ├── howl.webp                   # 1920x1420 animated WebP (3.25 MiB, 10fps, loop=0)
-│   ├── totoro.webp                 # 1920x1420 60s narrative WebP (3.78 MiB, 60,000 ms, loop=0)
+│   ├── totoro.webp                 # 1920x1420 animated WebP (3.52 MiB, 12fps, loop=0)
 │   ├── chihiro-light.webp          # 1920x1420 feathered WebP (0.15 MiB)
 │   └── chihiro-dark.webp           # 1920x1420 animated WebP (3.26 MiB, 16fps, loop=0)
 ├── cli-themes/
@@ -42,9 +42,7 @@ ghibli-theme/
 
 - **Shared Home & Chat framing**: Each theme points both `wallpapers.home` (`opacity: 1.0`) and `wallpapers.chat` (`0.34–0.44`) at the exact same `1920x1420` `.webp` file so transitioning from Home into a conversation has zero zoom or framing jump.
 - **Greeting clearance without visible seam**: Each `1920x1080` animated scene is extended to `1920x1420` via a `130px` half-cosine feather into a `340px` solid band matching the theme's exact `background` hex.
-- **Seamless infinite playback**: Animated `.webp` assets stay strictly below Antigravity's `4 MiB` per-surface limit with `ANIM loop=0`.
-  - **`totoro.webp` (v2 — True 60-Second Narrative Loop, `3.78 MiB`, `60,000 ms`)**: Built with a custom RIFF/ANMF WebP muxer using pixel-locked resting/eye-contact/blink keyframes and two start/end-locked `1080p` motion clips. During `0–10s`, the girl gently tilts her red umbrella back-left and shares a warm eye-contact smile with Totoro before returning smoothly to the resting pose; during `10–60s`, the scene rests at `q=86` full-1080p clarity while Totoro blinks naturally every `10s` (`t = 20s, 30s, 40s, 50s`) beneath subtle warm streetlamp breathing, ending seamlessly on Frame `0`.
-  - **`howl.webp` & `chihiro-dark.webp`**: Built with cosine cross-dissolve loop windows (`ANIM loop=0`).
+- **Seamless infinite playback**: Animated `.webp` assets are built with cosine cross-dissolve loop windows (`ANIM loop=0`) and stay strictly below Antigravity's `4 MiB` per-surface limit.
 - **Unobstructed chat reading**: `wallpapers.chatColumn` is intentionally omitted so prose and code remain clean without a vertical dark veil bar.
 
 ## 4. Contrast Verification (WCAG AA / AAA)
