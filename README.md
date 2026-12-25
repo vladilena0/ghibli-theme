@@ -13,7 +13,7 @@ A collection of anime-named, official non-invasive **Studio Ghibli** themes for 
 | Theme Name | Mode | Wallpaper | Palette Vibe |
 | :--- | :---: | :--- | :--- |
 | **哈尔的移动城堡** (*Howl's Moving Castle*) | Light | 1080p animated WebP (`3.25 MiB`, `loop=0`) | Low-glare warm parchment (`#EFE9DD`) & forest sage |
-| **龙猫** (*My Neighbor Totoro*) | Dark | 1080p animated WebP (`3.52 MiB`, `loop=0`) | Deep rainy moss forest (`#1A251F`) & warm cream |
+| **龙猫** (*My Neighbor Totoro*) | Dark | 1080p animated WebP (`3.83 MiB`, `loop=0`, solo HD remaster) | Deep rainy moss forest (`#1A251F`) & warm cream |
 | **千与千寻** (*Spirited Away — Sea Train*) | Light | 1080p feathered WebP (`149 KiB`, auto-paired) | Soft twilight lavender mist (`#E7E3EE`) & plum rose |
 | **千与千寻** (*Spirited Away — Bathhouse Night*) | Dark | 1080p animated WebP (`3.26 MiB`, `loop=0`) | Midnight Aburaya plum (`#1A1420`) & lantern gold |
 
@@ -78,7 +78,7 @@ Optional adaptive Dark/Light pairing in `~/.gemini/antigravity-cli/settings.json
 | 主题预设名 | 模式 | 壁纸规格 | 配色氛围 |
 | :--- | :---: | :--- | :--- |
 | **`哈尔的移动城堡`** (`howl`) | 浅色 | 1080p 动态 WebP（`3.25 MiB`，无限无缝循环） | 低眩光暖画纸（`#EFE9DD`）+ 森林松绿 |
-| **`龙猫`** (`totoro`) | 深色 | 1080p 动态 WebP（`3.52 MiB`，无限无缝循环） | 雨夜深苔藓绿（`#1A251F`）+ 暖米字色 |
+| **`龙猫`** (`totoro`) | 深色 | 1080p 动态 WebP（`3.83 MiB`，独处龙猫 Flow 高清重塑无缝循环） | 雨夜深苔藓绿（`#1A251F`）+ 暖米字色 |
 | **`千与千寻`**（浅色 · 海上列车） | 浅色 | 1080p 羽化高清 WebP（与汤屋夜自动深浅配对） | 黄昏雾紫云海（`#E7E3EE`）+ 柔梅红点缀 |
 | **`千与千寻`**（深色 · 汤屋夜） | 深色 | 1080p 动态 WebP（`3.26 MiB`，无限无缝循环） | 汤屋暮紫夜空（`#1A1420`）+ 暖金灯火 |
 
