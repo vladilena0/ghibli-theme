@@ -1,0 +1,57 @@
+{
+  "id": "howl",
+  "label": "哈尔的移动城堡",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFE9DD",
+    "foreground": "#2B2622",
+    "primary": "#3D6E4E",
+    "primaryForeground": "#F7F3EB",
+    "codeForeground": "#2D5B7A",
+    "sidebar": "#E2D9C9",
+    "card": "#F6F1E7E8",
+    "homeGlow": "#7CC1F934",
+    "border": "#4A45403A",
+    "cardBorder": "#5A524844",
+    "link": "#285D88",
+    "success": "#2D6B46",
+    "warning": "#8A5610",
+    "error": "#A33A32",
+    "sidebarStrong": "#D5C9B6",
+    "cardStrong": "#F8F3EA",
+    "borderStrong": "#4A45406C",
+    "cardBorderStrong": "#5A524874"
+  },
+  "syntax": {
+    "comment": "#5F5952",
+    "punctuation": "#544E48",
+    "property": "#2D5B7A",
+    "deleted": "#A33A32",
+    "inserted": "#2D6B46",
+    "tag": "#285D88",
+    "constant": "#994238",
+    "number": "#994238",
+    "string": "#825414",
+    "attrName": "#6E4270",
+    "builtin": "#266668",
+    "operator": "#266668",
+    "variable": "#2B2622",
+    "attrValue": "#825414",
+    "keyword": "#6E4270",
+    "function": "#2E6943",
+    "className": "#2D5B85",
+    "regex": "#8F4A20"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/howl.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/howl.webp",
+      "rendering": "auto",
+      "opacity": 0.34
+    }
+  }
+}

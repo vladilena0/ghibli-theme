@@ -1,0 +1,57 @@
+{
+  "id": "chihiro-dark",
+  "label": "千与千寻",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1420",
+    "foreground": "#ECE4F5",
+    "primary": "#F09472",
+    "primaryForeground": "#1A1118",
+    "codeForeground": "#F8C882",
+    "sidebar": "#130E18",
+    "card": "#241B2DE6",
+    "homeGlow": "#FF986834",
+    "border": "#B898D03E",
+    "cardBorder": "#B898D048",
+    "link": "#88B8F0",
+    "success": "#82CE9C",
+    "warning": "#FFD080",
+    "error": "#FF8C82",
+    "sidebarStrong": "#0D0911",
+    "cardStrong": "#2C2136",
+    "borderStrong": "#C8A8E06C",
+    "cardBorderStrong": "#C8A8E076"
+  },
+  "syntax": {
+    "comment": "#9A89AD",
+    "punctuation": "#AC9BBF",
+    "property": "#96C4F0",
+    "deleted": "#FF8C82",
+    "inserted": "#82CE9C",
+    "tag": "#88B8F0",
+    "constant": "#FF9686",
+    "number": "#FF9686",
+    "string": "#FFD080",
+    "attrName": "#DCA0DC",
+    "builtin": "#88D8D0",
+    "operator": "#88D8D0",
+    "variable": "#ECE4F5",
+    "attrValue": "#FFE0A0",
+    "keyword": "#DCA0DC",
+    "function": "#88C898",
+    "className": "#8CB0E4",
+    "regex": "#FFB07A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/chihiro-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chihiro-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "totoro",
+  "label": "龙猫",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A251F",
+    "foreground": "#EAE2D3",
+    "primary": "#6FB88A",
+    "primaryForeground": "#101B15",
+    "codeForeground": "#9CC9AC",
+    "sidebar": "#131C17",
+    "card": "#223028E6",
+    "homeGlow": "#6FB88A30",
+    "border": "#8FB89F3C",
+    "cardBorder": "#8FB89F46",
+    "link": "#7CB8E0",
+    "success": "#6FC496",
+    "warning": "#E8BC64",
+    "error": "#E68A8A",
+    "sidebarStrong": "#0E1611",
+    "cardStrong": "#28382F",
+    "borderStrong": "#8FB89F6A",
+    "cardBorderStrong": "#8FB89F74"
+  },
+  "syntax": {
+    "comment": "#88A896",
+    "punctuation": "#9BB3A4",
+    "property": "#88C2B8",
+    "deleted": "#E68A8A",
+    "inserted": "#6FC496",
+    "tag": "#7CB8E0",
+    "constant": "#E69595",
+    "number": "#E69595",
+    "string": "#DDB459",
+    "attrName": "#C49BC4",
+    "builtin": "#76C8BC",
+    "operator": "#76C8BC",
+    "variable": "#EAE2D3",
+    "attrValue": "#E6C473",
+    "keyword": "#C49BC4",
+    "function": "#8FC4A3",
+    "className": "#7AB0DB",
+    "regex": "#E8B06E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/totoro.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/totoro.webp",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}
