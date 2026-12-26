@@ -1,8 +1,8 @@
 {
   "name": "ghibli",
   "displayName": "Studio Ghibli Themes",
-  "version": "1.0.0",
-  "description": "Studio Ghibli anime-named Light & Dark themes for Google Antigravity App & agy CLI (Howl's Moving Castle, My Neighbor Totoro, Spirited Away) with 1080p seamless looping animated WebP wallpapers.",
+  "version": "1.2.0",
+  "description": "Studio Ghibli anime-named Light & Dark themes for Google Antigravity App & agy CLI (Howl's Moving Castle, My Neighbor Totoro, Spirited Away Bathhouse Night, and adaptive Light/Dark Sea Train) with jitter-free 12fps 1080p looping WebP wallpapers.",
   "author": {
     "name": "vladilena",
     "url": "https://github.com/vladilena0"

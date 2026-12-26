@@ -1,0 +1,57 @@
+{
+  "id": "sea-train-dark",
+  "label": "千与千寻 · 海上列车",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131D2E",
+    "foreground": "#EAF0F8",
+    "primary": "#58B8A4",
+    "primaryForeground": "#0B1917",
+    "codeForeground": "#8EC8EE",
+    "sidebar": "#0D1523",
+    "card": "#19263CE6",
+    "homeGlow": "#F2B86A2E",
+    "border": "#87B9B93D",
+    "cardBorder": "#87B9B947",
+    "link": "#7FBDF2",
+    "success": "#7ED4B0",
+    "warning": "#F0C578",
+    "error": "#F2998E",
+    "sidebarStrong": "#09101B",
+    "cardStrong": "#20304B",
+    "borderStrong": "#87B9B96E",
+    "cardBorderStrong": "#87B9B978"
+  },
+  "syntax": {
+    "comment": "#8599B4",
+    "punctuation": "#92A5C0",
+    "property": "#8EC8EE",
+    "deleted": "#F2998E",
+    "inserted": "#7ED4B0",
+    "tag": "#7FBDF2",
+    "constant": "#F2998E",
+    "number": "#F2998E",
+    "string": "#F0C578",
+    "attrName": "#E6A4C8",
+    "builtin": "#76D4CC",
+    "operator": "#76D4CC",
+    "variable": "#EAF0F8",
+    "attrValue": "#F5D28E",
+    "keyword": "#E6A4C8",
+    "function": "#7ED4B0",
+    "className": "#8EC8EE",
+    "regex": "#F2B47A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sea-train-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sea-train-dark.webp",
+      "rendering": "auto",
+      "opacity": 0.48
+    }
+  }
+}
